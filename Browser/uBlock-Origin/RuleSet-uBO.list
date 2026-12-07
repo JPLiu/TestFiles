@@ -1,6 +1,6 @@
 [Adblock Plus 2.0]
 ! Title: Liu's uBO RuleSet
-! Version: 20261122152428
+! Version: 20261207213434
 ! Expires: 1 days
 ! Homepage: https://github.com/JPLiu/TestFiles/tree/main/Browser/uBlock-Origin
 
@@ -83,6 +83,7 @@ yuanbao.tencent.com##.agent-dialogue__tool
 ||jmcixiang.com^
 ||kmw.com^
 ||yunqishi.net^
+||wlgooo.com^
 $removeparam=from_source
 $removeparam=share_app_name
 $removeparam=share_medium
