@@ -20,6 +20,14 @@ DOMAIN-SUFFIX,weserv.nl
 
 # ------------------------------------------------------
 
+#Broswer
+# Kiss-Translator
+DOMAIN-KEYWORD,kiss-translator
+# RSSFind Violentmonkey
+DOMAIN-KEYWORD,rssfind
+
+# ------------------------------------------------------
+
 # Bank
 DOMAIN-SUFFIX,drcbank.com
 
