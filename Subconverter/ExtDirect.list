@@ -57,9 +57,6 @@ DOMAIN,i.gkd.li
 # Go2Think https://go2think.com/
 DOMAIN,go2think.com
 
-# HiBitUninstaller https://www.hibitsoft.ir/index.html
-DOMAIN-SUFFIX,hibitsoft.ir
-
 # 蜜柑计划 https://mikanime.tv/ 国内站
 DOMAIN-SUFFIX,mikanime.tv
 DOMAIN-SUFFIX,raws.dev
