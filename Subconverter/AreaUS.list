@@ -1,0 +1,13 @@
+# Area US List
+
+# ------------------------------------------------------
+
+# Aurora Store @GEOSITE
+DOMAIN-SUFFIX,auroraoss.com
+
+# Peter Lowe’s Ad and tracking server list
+# https://pgl.yoyo.org/adservers/serverlist.php
+DOMAIN-SUFFIX,yoyo.org
+
+
+

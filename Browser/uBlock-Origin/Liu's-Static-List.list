@@ -1,0 +1,180 @@
+[Adblock Plus 2.0]
+! Title: Liu's Static List
+! Version: 20261229214426
+! Expires: 1 days
+! Homepage: https://github.com/JPLiu/TestFiles/tree/main/Browser/uBlock-Origin
+! 基础过滤规则，通用。
+
+! 通用规则
+
+! 拦截规则
+
+! 禁用脚本规则
+|http*://$script,domain=baywatch.cn|cnrencai.com
+
+! 修正规则（暂无）
+
+! 专用规则（排序按主域名顺序，通用规则分类以全大写，专用规则全小写）
+
+! 18comic
+! https://18comic.vip
+! 首页广告、图片插入广告
+18comic.vip##.div-bf-pv
+18comic.vip##div[data-show="ok"]
+! 移除移动端广告提示
+18comic.vip##div[data-group="sticky2"]
+18comic.vip##div[class="hidden-lg"]
+! 移除移动端浮窗广告
+18comic.vip##iframe[scrolling="no"]
+
+! anime1
+! https://anime1.me
+! 移除界面广告
+anime1.me##div[id^="ad-"]
+
+! baidu
+! https://pan.baidu.com
+! 个人云盘 顶部广告
+pan.baidu.com##button[status="svipline"]
+
+! bilibili
+! 移除 PC 端班头图
+www.bilibili.com##div[class="recommended-swipe"]
+
+! brave
+! https://search.brave.com
+! 应用推广（用于 Firefox）
+search.brave.com##.mobile-promo-content
+search.brave.com##.download-cta
+
+! csdn
+! https://blog.csdn.net/
+! CSDN去登录提示
+! 参考 https://bbs.kafan.cn/thread-2247032-1-1.html
+||g.csdnimg.cn/asdf/*/trackad.js|$script,important
+||csdnimg.cn/release/passport_fe/$script
+! CSDN去登录提示 补充规则
+blog.csdn.net##.passport-login-container
+
+! ecosia
+! https://www.ecosia.org
+! 搜索结果页底部无用栏目
+ecosia.org##.main-footer-visual
+ecosia.org##.card--border.card--as-a.card.chat-card.footer-card
+! 搜索结果页顶部扩展广告
+ecosia.org##.main-header__install-cta
+! 搜索结果页顶部版头广告
+ecosia.org##.banner
+! 搜索结果页关闭广告扩展的提示
+ecosia.org##div[data-test-id^="ad-block-notice"]
+ecosia.org##div[data-test-id="binary-feedback"]
+
+! hanime1
+! https://hanime1.me/
+! 遗留空白-广告位
+hanime1.me##div[id="myHeader"]
+hanime1.me##div[id="more-related-ad"]
+hanime1.me##div[id="close-mobile-ad-btn"]
+hanime1.me##[href*="erodalabs.com"]
+
+! kafan
+! https://bbs.kafan.cn/
+! 版面优化 去除签名 界面清理
+bbs.kafan.cn##.pbn.cl.bm_c
+bbs.kafan.cn##.plm.plc
+
+! mikan
+! https://mikanime.tv/
+! 移动端 插入广告
+mikanime.tv##div[class="yz-ad hidden-xs hidden-sm"]
+mikanime.tv##div[class="yz-ad hidden-lg hidden-md"]
+
+! qq
+! 企业微信 移除下载页介绍栏目 方便下载
+! https://work.weixin.qq.com
+work.weixin.qq.com##.index_head
+work.weixin.qq.com##.index_top
+work.weixin.qq.com##div[class="index_section index_section_Case"]
+work.weixin.qq.com##div[class="index_section index_section_server_deploy "]
+
+! qq 邮箱 顶部栏目，设置页 会员提示
+wx.mail.qq.com##div[class^="xmail-cmp-vip"]
+wx.mail.qq.com##div[class="header-right-notice"]
+wx.mail.qq.com##div[class^="cmp-vip"]
+
+! totalcmd
+! https://totalcmd.net/
+! 图片广告
+||totalcmd.net/images/*-700.jpg$image
+
+! weibo
+! https://weibo.com/
+! 专栏页面底部推广
+weibo.com##div[node-type="recommend"]
+! 用户主页轮播图
+weibo.com##div[class*="ProfileFocusPic_box_"]
+
+! wenku8
+! https://www.wenku8.net/
+! 图片广告
+wenku8.*##[id^="adv"]
+
+! wnacg
+! https://wnlink.ru/
+! 插入广告 GIF 或 JPG
+wnacg.*##a[href*="erodatalabs.com"]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##a[href*="erodatalabs.com"]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##a[href*="erodatalabs.com"]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##a[href*="erodatalabs.com"]
+
+wnacg.*##a[href*=".shop"]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##a[href*=".shop"]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##a[href*=".shop"]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##a[href*=".shop"]
+
+wnacg.*##a[href*=".site"]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##a[href*=".site"]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##a[href*=".site"]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##a[href*=".site"]
+
+wnacg.*##a[href*=".online"]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##a[href*=".online"]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##a[href*=".online"]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##a[href*=".online"]
+
+wnacg.*##li[class="cate-0"]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##li[class="cate-0"]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##li[class="cate-0"]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##li[class="cate-0"]
+
+wnacg.*##a[href*="link-index-aid"]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##a[href*="link-index-aid"]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##a[href*="link-index-aid"]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##a[href*="link-index-aid"]
+
+wnacg.*##a[href*="attributionId="]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##a[href*="attributionId="]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##a[href*="attributionId="]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##a[href*="attributionId="]
+
+! 隐藏“热门推荐”的标题栏和整个推荐
+wnacg.*##div.dv-section-hd
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##div.dv-section-hd
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##div.dv-section-hd
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##div.dv-section-hd
+
+wnacg.*##div.dv-rec-grid
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##div.dv-rec-grid
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##div.dv-rec-grid
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##div.dv-rec-grid
+
+! yuanbao
+! https://yuanbao.tencent.com
+! PC 版下载推广
+yuanbao.tencent.com##div[class^="index_downloadPCAds"]
+yuanbao.tencent.com##.agent-dialogue__tool
+
+! 资源屏蔽规则参考 https://help.adblockplus.org/hc/en-us/articles/360062733293
+! *$document,font,image,match-case,media,domain=example.com
+! *$object,other,ping,popup,script,stylesheet,subdocument,webrtc,websocket,xmlhttprequest,domain=example.com
+! *$elemhide,generichide,genericblock,domain=example.com

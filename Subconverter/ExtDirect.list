@@ -1,0 +1,78 @@
+# Extra Direct List
+
+# ------------------------------------------------------
+
+# Resource
+# 极客族 https://www.geekzu.cn/
+DOMAIN-SUFFIX,geekzu.cn
+
+# Resource Public CDN
+# https://inn-studio.com/
+DOMAIN-SUFFIX,inn-studio.com
+# https://share.dmhy.org/
+
+# Resource Public Picture
+# https://img.2222.moe/
+DOMAIN-SUFFIX,2222.moe
+
+# https://images.weserv.nl/
+DOMAIN-SUFFIX,weserv.nl
+
+# ------------------------------------------------------
+
+# Broswer
+# Kiss-Translator
+DOMAIN-KEYWORD,kiss-translator
+# RSSFind Violentmonkey
+DOMAIN-KEYWORD,rssfind
+
+# ------------------------------------------------------
+
+# Bank
+DOMAIN-SUFFIX,drcbank.com
+
+# Wdxuexi
+DOMAIN-SUFFIX,wdxuexi.com
+
+# Trackerslists
+DOMAIN-SUFFIX,trackerslist.com
+
+# Xiaomi
+DOMAIN-SUFFIX,browser.miui.srv
+
+# ------------------------------------------------------
+
+# 神奇宝贝百科 https://wiki.52poke.com
+DOMAIN-SUFFIX,52poke.com
+
+# AnyFeeder https://plink.anyfeeder.com/
+DOMAIN-SUFFIX,anyfeeder.com
+
+# AutoHotkey https://www.autohotkey.com/
+DOMAIN-SUFFIX,autohotkey.com
+
+# GKD https://i.gkd.li/device
+DOMAIN,i.gkd.li
+
+# Go2Think https://go2think.com/
+DOMAIN,go2think.com
+
+# 蜜柑计划 https://mikanime.tv/ 国内站
+DOMAIN-SUFFIX,mikanime.tv
+DOMAIN-SUFFIX,raws.dev
+
+# Paratranz https://paratranz.cn
+DOMAIN-SUFFIX,paratranz.cn
+
+# 字幕库 https://srtku.com
+DOMAIN-SUFFIX,srtku.com
+
+# WhatIsMyBrowser https://www.whatismybrowser.com/
+DOMAIN-SUFFIX,whatismybrowser.com
+
+# 善用佳软 https://xbeta.info
+DOMAIN-SUFFIX,xbeta.info
+
+# YuC's AnimeList https://yuc.wiki/
+DOMAIN-SUFFIX,yuc.wiki
+

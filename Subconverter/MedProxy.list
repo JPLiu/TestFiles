@@ -1,0 +1,21 @@
+# Media Proxy List
+
+# ------------------------------------------------------
+
+# Anime1 https://anime1.me/
+DOMAIN-SUFFIX,anime1.me
+DOMAIN-SUFFIX,anime1.tv
+DOMAIN-SUFFIX,anicdn.com
+
+# Hanime1 https://hanime1.me/ @GEOSITE
+# DOMAIN-SUFFIX,hanime1.me
+# DOMAIN-SUFFIX,hembed.com
+# DOMAIN-SUFFIX,hath.network
+
+# 蜜柑计划 https://mikanani.me @GEOSITE
+# DOMAIN-SUFFIX,mikanani.me
+
+# MissAV https://missav.ws @GEOSITE
+# DOMAIN-SUFFIX,missav.ws
+# DOMAIN-SUFFIX,missav.ai
+

@@ -1,0 +1,10 @@
+# Fix Proxy List
+
+# ------------------------------------------------------
+
+# Google Play Download Fix
+# https://github.com/2dust/v2rayNG/issues/1234
+DOMAIN,services.googleapis.cn
+DOMAIN,services.googleapis.com
+# @GEOSITE google-play
+# DOMAIN-SUFFIX,xn--ngstr-lra8j.com

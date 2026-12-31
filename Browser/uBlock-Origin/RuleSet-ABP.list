@@ -1,0 +1,88 @@
+[Adblock Plus 2.0]
+! Title: Liu's ABP RuleSet
+! Version: 20261229214426
+! Expires: 1 days
+! Homepage: https://github.com/JPLiu/TestFiles/tree/main/Browser/uBlock-Origin
+
+|http*://$script,domain=baywatch.cn|cnrencai.com
+18comic.vip##.div-bf-pv
+18comic.vip##div[data-show="ok"]
+18comic.vip##div[data-group="sticky2"]
+18comic.vip##div[class="hidden-lg"]
+18comic.vip##iframe[scrolling="no"]
+anime1.me##div[id^="ad-"]
+pan.baidu.com##button[status="svipline"]
+www.bilibili.com##div[class="recommended-swipe"]
+search.brave.com##.mobile-promo-content
+search.brave.com##.download-cta
+||g.csdnimg.cn/asdf/*/trackad.js|$script,important
+||csdnimg.cn/release/passport_fe/$script
+blog.csdn.net##.passport-login-container
+ecosia.org##.main-footer-visual
+ecosia.org##.card--border.card--as-a.card.chat-card.footer-card
+ecosia.org##.main-header__install-cta
+ecosia.org##.banner
+ecosia.org##div[data-test-id^="ad-block-notice"]
+ecosia.org##div[data-test-id="binary-feedback"]
+hanime1.me##div[id="myHeader"]
+hanime1.me##div[id="more-related-ad"]
+hanime1.me##div[id="close-mobile-ad-btn"]
+hanime1.me##[href*="erodalabs.com"]
+bbs.kafan.cn##.pbn.cl.bm_c
+bbs.kafan.cn##.plm.plc
+mikanime.tv##div[class="yz-ad hidden-xs hidden-sm"]
+mikanime.tv##div[class="yz-ad hidden-lg hidden-md"]
+work.weixin.qq.com##.index_head
+work.weixin.qq.com##.index_top
+work.weixin.qq.com##div[class="index_section index_section_Case"]
+work.weixin.qq.com##div[class="index_section index_section_server_deploy "]
+wx.mail.qq.com##div[class^="xmail-cmp-vip"]
+wx.mail.qq.com##div[class="header-right-notice"]
+wx.mail.qq.com##div[class^="cmp-vip"]
+||totalcmd.net/images/*-700.jpg$image
+weibo.com##div[node-type="recommend"]
+weibo.com##div[class*="ProfileFocusPic_box_"]
+wenku8.*##[id^="adv"]
+wnacg.*##a[href*="erodatalabs.com"]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##a[href*="erodatalabs.com"]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##a[href*="erodatalabs.com"]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##a[href*="erodatalabs.com"]
+wnacg.*##a[href*=".shop"]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##a[href*=".shop"]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##a[href*=".shop"]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##a[href*=".shop"]
+wnacg.*##a[href*=".site"]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##a[href*=".site"]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##a[href*=".site"]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##a[href*=".site"]
+wnacg.*##a[href*=".online"]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##a[href*=".online"]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##a[href*=".online"]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##a[href*=".online"]
+wnacg.*##li[class="cate-0"]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##li[class="cate-0"]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##li[class="cate-0"]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##li[class="cate-0"]
+wnacg.*##a[href*="link-index-aid"]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##a[href*="link-index-aid"]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##a[href*="link-index-aid"]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##a[href*="link-index-aid"]
+wnacg.*##a[href*="attributionId="]
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##a[href*="attributionId="]
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##a[href*="attributionId="]
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##a[href*="attributionId="]
+wnacg.*##div.dv-section-hd
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##div.dv-section-hd
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##div.dv-section-hd
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##div.dv-section-hd
+wnacg.*##div.dv-rec-grid
+wnacg01.*,wnacg02.*,wnacg03.*,wnacg04.*,wnacg05.*,wnacg06.*,wnacg07.*,wnacg08.*,wnacg09.*##div.dv-rec-grid
+wn01.*,wn02.*,wn03.*,wn04.*,wn05.*,wn06.*,wn07.*,wn08.*,wn09.*##div.dv-rec-grid
+wn001.*,wn002.*,wn003.*,wn004.*,wn005.*,wn006.*,wn007.*,wn008.*,wn009.*##div.dv-rec-grid
+yuanbao.tencent.com##div[class^="index_downloadPCAds"]
+yuanbao.tencent.com##.agent-dialogue__tool
+||baijiahao.baidu.com^
+||jmcixiang.com^
+||kmw.com^
+||yunqishi.net^
+||wlgooo.com^

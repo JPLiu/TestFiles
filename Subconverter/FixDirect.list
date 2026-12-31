@@ -1,0 +1,19 @@
+# Fix Direct List
+
+# ------------------------------------------------------
+
+# CordC
+DOMAIN-KEYWORD,cordc
+# DOMAIN-SUFFIX,cordc.cc
+# DOMAIN-SUFFIX,cordc.net
+# DOMAIN-SUFFIX,cordc.xyz
+# DOMAIN-SUFFIX,cordcloud.biz
+
+# Fix AWAvenueAdsRule
+# https://awavenue.top/Knowledge.html
+DOMAIN-SUFFIX,a0.app.xiaomi.com
+DOMAIN-SUFFIX,shouji.sougou.com
+
+# Personal Blog
+DOMAIN,jpliu.github.io
+
